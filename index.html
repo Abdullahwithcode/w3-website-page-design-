@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W3Schools CSS Tutorial Clone</title>
+  
+  <link rel="icon" href="https://www.w3schools.com/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.top-header {
+  background-color: rgb(224, 22, 22);
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  padding: 8px 25px;
+  border-bottom: 1px solid rgb(107, 12, 12);
+  gap: 15px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.header-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.header-nav ul li a {
+  text-decoration: none;
+  color: rgb(255, 249, 249);
+  font-weight: 600;
+}
+
+.header-nav ul li a:hover {
+  color: rgb(5, 5, 27);
+}
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: rgb(134, 8, 8);
+  border-radius: 5px;
+  padding: 4px 8px;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 5px;
+}
+
+.search-box i {
+  color: #282A35;
+}
+
+
+.top-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.top-icons a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.top-icons a:hover {
+  color: rgb(17, 208, 17);
+}
+
+.sign-in {
+  background-color: rgb(250, 250, 114);
+  color: white !important;
+  padding: 7px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.sign-in:hover {
+  background-color: blue;
+}
+
+
+.main-nav {
+  background-color: black;
+  overflow-x: auto;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  padding: 8px 20px;
+  white-space: nowrap;
+}
+
+.main-nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+  background-color: rgb(163, 154, 154);
+  border-radius: 5px;
+}
+
+
+.container {
+  display: flex;
+  background-color: gray;
+}
+
+
+.sidebar {
+  width: 240px;
+  background-color: rgb(26, 220, 8);
+  padding: 20px;
+  height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  margin-bottom: 15px;
+  color: black;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: black;
+  display: block;
+  padding: 5px 0;
+}
+
+.sidebar ul li a:hover {
+  color: rgb(214, 19, 126);
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: white;
+}
+
+.main-content h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.content-box {
+  background-color: gray;
+  padding: 25px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.content-box h2 {
+  margin-bottom: 15px;
+}
+
+.start-btn {
+  margin-top: 20px;
+  background-color: #07e34d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background-color: blue;
+}
+
+
+.right-ad {
+  width: 200px;
+  background-color: lightgreen;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.right-ad button {
+  background-color: white;
+  color: lightgreen;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+  
+}
+
+.right-ad button:hover {
+  background-color: blue;
+}
+
+
+.sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgb(10, 202, 10);
+  border-radius: 4px;
+}
+
+
+
+
+  </style>
+</head>
+<body>
+
+  
+  <header class="top-header">
+    <div class="logo">
+      <img src="https://www.w3schools.com/images/w3schools_logo_436_2.png" alt="W3Schools Logo">
+    </div>
+
+    <nav class="header-nav">
+      <ul>
+        <li><a href="#">Tutorials </a></li>
+        <li><a href="#">References </a></li>
+        <li><a href="#">Exercises </a></li>
+        <li><a href="#">Certificates </a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search...">
+      <i class="fa fa-magnifying-glass"></i>
+    </div>
+
+   
+    <div class="top-icons">
+      <a href="#"><i class="fa-solid fa-graduation-cap"></i> For Teachers</a>
+      <a href="#"><i class="fa-solid fa-arrow-up-from-bracket"></i> Upgrade</a>
+      <a href="#"><i class="fa-solid fa-certificate"></i> Get Certified</a>
+      <a href="#" class="sign-in"><i class="fa-solid fa-user"></i> Sign In</a>
+    </div>
+  </header>
+
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#">HTML</a></li>
+      <li><a href="#" class="active">CSS</a></li>
+      <li><a href="#">JAVASCRIPT</a></li>
+      <li><a href="#">SQL</a></li>
+      <li><a href="#">PYTHON</a></li>
+      <li><a href="#">JAVA</a></li>
+      <li><a href="#">PHP</a></li>
+      <li><a href="#">HOW TO</a></li>
+      <li><a href="#">W3.CSS</a></li>
+      <li><a href="#">C</a></li>
+      <li><a href="#">C++</a></li>
+      <li><a href="#">C#</a></li>
+      <li><a href="#">BOOTSTRAP</a></li>
+      <li><a href="#">REACT</a></li>
+      <li><a href="#">MYSQL</a></li>
+      <li><a href="#">JQUERY</a></li>
+      <li><a href="#">EXCEL</a></li>
+      <li><a href="#">XML</a></li>
+    </ul>
+  </nav>
+
+ 
+  <div class="container">
+   
+    <aside class="sidebar">
+      <h3>CSS Tutorial</h3>
+      <ul>
+        <li><a href="#">CSS Home</a></li>
+        <li><a href="#">CSS Introduction</a></li>
+        <li><a href="#">CSS Syntax</a></li>
+        <li><a href="#">CSS Selectors</a></li>
+        <li><a href="#">CSS How To</a></li>
+        <li><a href="#">CSS Comments</a></li>
+        <li><a href="#">CSS Colors</a></li>
+        <li><a href="#">CSS Backgrounds</a></li>
+        <li><a href="#">CSS Borders</a></li>
+        <li><a href="#">CSS Margins</a></li>
+        <li><a href="#">CSS Padding</a></li>
+        <li><a href="#">CSS Height/Width</a></li>
+        <li><a href="#">CSS Box Model</a></li>
+        <li><a href="#">CSS Outline</a></li>
+        <li><a href="#">CSS Text</a></li>
+        <li><a href="#">CSS Fonts</a></li>
+        <li><a href="#">CSS Icons</a></li>
+        <li><a href="#">CSS Links</a></li>
+        <li><a href="#">CSS Lists</a></li>
+        <li><a href="#">CSS Tables</a></li>
+        <li><a href="#">CSS Display</a></li>
+        <li><a href="#">CSS Max-width</a></li>
+        <li><a href="#">CSS Position</a></li>
+        <li><a href="#">CSS Z-index</a></li>
+        <li><a href="#">CSS Overflow</a></li>
+        <li><a href="#">CSS Float</a></li>
+        <li><a href="#">CSS Inline-block</a></li>
+        <li><a href="#">CSS Align</a></li>
+        <li><a href="#">CSS Grid</a></li>
+        <li><a href="#">CSS Flexbox</a></li>
+        <li><a href="#">CSS Variables</a></li>
+        <li><a href="#">CSS Transitions</a></li>
+        <li><a href="#">CSS Animations</a></li>
+        <li><a href="#">CSS Responsive</a></li>
+        <li><a href="#">CSS Units</a></li>
+      </ul>
+    </aside>
+
+  
+    <main class="main-content">
+      <h1>CSS Tutorial</h1>
+      <div class="content-box">
+        <h2>Learn CSS</h2>
+        <p>CSS is the language we use to style an HTML document.</p>
+        <p>CSS describes how HTML elements should be displayed.</p>
+        <p>This tutorial will teach you CSS from basic to advanced.</p>
+        <button class="start-btn">Start learning CSS now »</button>
+      </div>
+    </main>
+
+    
+    <aside class="right-ad">
+      <div class="ad-box">
+        <p><strong>Unlock every paid feature</strong></p>
+        <button>Explore now</button>
+      </div>
+    </aside>
+  </div>
+
+</body>
+</html>
